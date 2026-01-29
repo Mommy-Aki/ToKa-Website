@@ -1,0 +1,8 @@
+{
+  "AppName": "ToKa Web",
+  "Debugging": false,
+  "TemplateRootPath": "./ToKa/Templates",
+  "StaticRootPath": "./ToKa/Static",
+  "Lifetime [Days]": 0.007,
+  "SecretKey": "STEPH CATT[L]Y :3"
+}

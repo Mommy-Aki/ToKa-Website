@@ -1,0 +1,73 @@
+body:not(.ErrorText) 
+{
+    /* Background */
+    background-color:#AAFFAAAA;
+    color:#000000FF;
+}
+
+* {
+    font-family:[Global User Interface, Arial]
+}
+.RightLocked {
+    position: fixed;
+    top:0;
+    right:0;
+    vertical-align: middle;
+}
+
+div.Hero 
+{
+    /* Background */
+    background-image: url("../../Static/Images/HeroBanner/BannerBG.jpg") !important;
+
+    /* Placement */
+    position: relative;
+
+    /* Positioning */
+    left: -1%;
+
+
+    /* Sizing */
+    width: 108%;
+    height: 42vw;
+
+    /* Padding */
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+
+    /* allighning */
+    align-content: center !important;
+
+    /* Text within Hero banner */
+    p, h1, h2, h3, h4
+    {
+        /* Background */
+        background-color: #ffffff66;
+
+        /* Sizing */
+        scale: 100%;
+        max-width: max-content;
+        max-height: max-content;
+
+        /* Allighning */
+        text-align: center;
+        align-self: center;
+
+        /* Placement */
+        position: relative;
+
+        /* Padding */
+        padding: .05rem;
+
+        /* Margins */
+        margin: 1.4em;
+        
+    }   
+}
+
+
+
+.ErrorText 
+{
+    color: #FF3333;
+}

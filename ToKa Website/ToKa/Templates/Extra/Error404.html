@@ -1,0 +1,14 @@
+{% extends './Base/Outline.html' %}
+
+
+<body>
+    {% block content%}
+    <div class="NavCoverPatch"></div>
+    <div>
+        <h2><b class="ErrorText">Error (Code: 404)</b>: Content could not be found</h2>
+        <a class="btn NavButton" href="/Help=ErrorCodes">What are Error Codes?</a>
+        <a class="btn NavButton" href="/{{OriginalPath}}">Try again?</a><br>
+        <a class="btn NavButton" href="/Home">Return Home?</a>
+    </div>
+    {% endblock content %}
+</body>

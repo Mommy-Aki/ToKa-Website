@@ -1,0 +1,40 @@
+{% extends './Extra/Imports.html' %}
+
+{% block base %}
+    <body>
+        <header>
+            <div class="btn-group">
+                <a href="/Home"><img src="../../Static/Images/Icon/ToKaIcon.png" /></a>
+
+                {% if Page == "Home" %}
+                    {% set Home = "CurrentPage" %}
+                {% elif Page == "Book" %}
+                    {% set Book = "CurrentPage" %}
+                {% elif Page == "Act" %}
+                    {% set Act = "CurrentPage" %}
+                {% elif Page == "Log" %}
+                    {% set Log = "CurrentPage" %}
+                {% elif Page == "Reg" %}
+                    {% set Reg = "CurrentPage" %}
+                {% endif %}
+
+                <a href="/Home" class="btn NavButton {{Home}}" aria-current="page">Home</a>
+                <a href="/Bookings" class="btn NavButton {{Book}}">Bookings</a>
+                <a href="/Activities" class="btn NavButton {{Act}}">Activities</a>
+
+                {% if User == -1 %}
+                    <a href="/Login" class="btn NavButton {{Log}}">Login</a>
+                    <a href="/Register" class="btn NavButton {{Reg}}">Register</a>
+                {% else %}
+                    <a class="RightLocked" href="/User"><img src="../../Static/Images/Icon/PlaceholderIcon.jpg" /></a>
+                {% endif %}
+            </div>
+        </header>
+
+        {% block content %}
+        {% endblock content %}
+        <footer>
+            <img src="../../Static/Images/Icon/ToKaIcon.png" />
+        </footer>
+    </body>
+{% endblock base %}

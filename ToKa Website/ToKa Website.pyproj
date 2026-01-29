@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>f30c12cc-703e-44c0-b967-36657be6c1e3</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{789894c7-04a9-4a11-a6b5-3f4435165112};{1b580a1a-fdb3-4b32-83e1-6407eb2722e6};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>AppExecutor.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Web launcher</LaunchProvider>
+    <WebBrowserUrl>http://127.0.0.1:5000</WebBrowserUrl>
+    <OutputPath>.</OutputPath>
+    <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
+    <Name>ToKa Website</Name>
+    <RootNamespace>ToKa Website</RootNamespace>
+    <SuppressEnvironmentCreationPrompt>True</SuppressEnvironmentCreationPrompt>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AppExecutor.py" />
+    <Compile Include="ToKa\AppConfig.py" />
+    <Compile Include="ToKa\AppDatabase.py" />
+    <Compile Include="ToKa\AppRoutes.py" />
+    <Compile Include="ToKa\AppSecurity.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="ToKa\" />
+    <Folder Include="ToKa\Database\" />
+    <Folder Include="ToKa\Database\Main Database\" />
+    <Folder Include="ToKa\Database\Content Database\" />
+    <Folder Include="ToKa\Static\Audio\" />
+    <Folder Include="ToKa\Static\Config\" />
+    <Folder Include="ToKa\Static\Images\" />
+    <Folder Include="ToKa\Static\Images\HeroBanner\" />
+    <Folder Include="ToKa\Static\Images\Icon\" />
+    <Folder Include="ToKa\Templates\" />
+    <Folder Include="ToKa\Static\" />
+    <Folder Include="ToKa\Templates\Base\" />
+    <Folder Include="ToKa\Templates\Extra\" />
+    <Folder Include="ToKa\Static\CSS\" />
+    <Folder Include="ToKa\Templates\Pages\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ToKa\Database\Content Database\PageContent.db" />
+    <Content Include="ToKa\Database\Main Database\Main.db" />
+    <Content Include="ToKa\Static\Audio\HomeBG.mp3" />
+    <Content Include="ToKa\Static\Config\Config.json" />
+    <Content Include="ToKa\Static\CSS\Generic.CSS" />
+    <Content Include="ToKa\Static\CSS\Header-Footer.CSS" />
+    <Content Include="ToKa\Static\CSS\Help.CSS" />
+    <Content Include="ToKa\Static\CSS\Forms.CSS" />
+    <Content Include="ToKa\Static\Images\HeroBanner\BannerBG.jpg" />
+    <Content Include="ToKa\Static\Images\Icon\PlaceholderIcon.jpg" />
+    <Content Include="ToKa\Static\Images\Icon\ToKaIcon.png" />
+    <Content Include="ToKa\Templates\Extra\Imports.html" />
+    <Content Include="ToKa\Templates\Pages\Help.html" />
+    <Content Include="ToKa\Templates\Pages\Home.html" />
+    <Content Include="ToKa\Templates\Pages\Login.html" />
+    <Content Include="ToKa\Templates\Pages\Register.html" />
+    <Page Include="ToKa\Templates\Extra\Error404.html" />
+    <Content Include="ToKa\Templates\Base\Outline.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Web.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://127.0.0.1:5000</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

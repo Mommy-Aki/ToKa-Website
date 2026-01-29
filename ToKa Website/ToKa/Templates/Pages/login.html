@@ -1,0 +1,12 @@
+{% extends './Base/Outline.html' %}
+
+{% block content %}
+<div class="NavCoverPatch"></div>
+<form action="/", method="POST">
+    <p>Email</p>
+    <input type="email" name="Email" />
+    <p>Password</p>
+    <input type="password" name="Pass" />
+    <input type="submit" />
+</form>
+{% endblock content %}

@@ -1,0 +1,80 @@
+header {
+    /* Background */
+    background-color: #7C8728;
+
+    /* Sizing */
+    width:100%;
+    height: 3em;
+
+    /* Placement */
+    position: fixed !important;
+
+    /* Positioning */
+    top: 0px !important;
+    left: 0px !important;
+
+    img
+    {
+        /* Sizing */
+        width:3em;
+        height:3em;
+
+        /* Margin */
+        margin-right:2em;
+        margin-top: .1rem;
+    }
+
+}
+
+.NavButton 
+{
+    /* Background */
+    background-color: #515541 !important;
+
+    /* Foreground */
+    color: #E8FE41 !important;
+
+    /* Margin */
+    margin: .5em;
+
+    /* Border */
+    border-radius: 10% !important;
+
+    /* Margin */
+    margin-left: 2em;
+    margin-right: 2em;
+}
+
+    .NavButton:hover {
+        /* Background */
+        background-color: #E8FE41 !important;
+
+        /* Foreground */
+        color: #515541 !important;
+
+        /* Margin */
+        margin: .5em;
+
+        /* Border */
+        border-radius: 10% !important;
+
+        /* Decoration */
+        text-decoration: underline;
+
+        /* Margin */
+        margin-left: 2em;
+        margin-right: 2em;
+    }
+
+.CurrentPage {
+    
+    /* Background */
+    background-color: #E8FE41 !important;
+
+    /* Foreground */
+    color: #515541 !important;
+}
+
+div.NavCoverPatch {
+    margin: 3em;
+}

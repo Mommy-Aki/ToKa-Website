@@ -1,0 +1,18 @@
+{% extends './Base/Outline.html' %}
+
+{% block content %}
+<div class="NavCoverPatch"></div>
+<h1>Help: {{PageContent[1]}}</h1>
+
+    {% for item in PageContent %}
+        {% if loop.index0 != 0 and loop.index0 != 1 and item != None and item != "" %}
+
+            <div class="InfoSection">
+                <!-- Paragraph -->
+                <p>{{item}}</p>
+            </div>
+
+
+        {% endif %}
+    {% endfor %}
+{% endblock content %}

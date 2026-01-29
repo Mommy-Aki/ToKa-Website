@@ -1,0 +1,22 @@
+div.InfoSection {
+    /* Border */
+    border-color: #7c8728;
+    border-width: 1rem;
+    border-style: solid;
+
+    /* Padding */
+    padding: .5rem;
+    padding-bottom: .125rem;
+
+    /* Margin */
+    margin: 1rem;
+
+}
+
+h1.Title {
+    /* Allign */
+    text-align: center;
+
+    /* Scale */
+    text-decoration: double;
+}
